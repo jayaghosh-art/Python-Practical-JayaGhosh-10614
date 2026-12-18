@@ -1,0 +1,24 @@
+2026-12-18 09:00:01 INFO Server started successfully
+2026-12-18 09:00:05 INFO User login successful for user admin
+2026-12-18 09:01:12 WARNING High memory usage detected on server
+2026-12-18 09:02:30 INFO Database connection established
+2026-12-18 09:03:45 ERROR Failed to load configuration file
+2026-12-18 09:04:10 INFO User login successful for user rahul
+2026-12-18 09:05:22 WARNING Slow response from database server
+2026-12-18 09:06:00 ERROR Database connection timeout
+2026-12-18 09:07:15 INFO File uploaded successfully by user rahul
+2026-12-18 09:08:40 INFO Cache cleared successfully
+2026-12-18 09:09:55 WARNING Disk space running low on server
+2026-12-18 09:10:30 ERROR Unable to send email notification
+2026-12-18 09:11:05 INFO User logout successful for user admin
+2026-12-18 09:12:18 INFO Backup started on server
+2026-12-18 09:13:47 WARNING Backup taking longer than expected
+2026-12-18 09:14:59 INFO Backup completed successfully
+2026-12-18 09:15:20 ERROR Invalid request received from client
+2026-12-18 09:16:33 INFO User login successful for user amit
+2026-12-18 09:17:41 WARNING Multiple failed login attempts detected
+2026-12-18 09:18:50 INFO Server health check passed
+2026-12-18 09:19:26 ERROR Service crashed unexpectedly
+2026-12-18 09:20:03 INFO Service restarted successfully
+2026-12-18 09:21:11 INFO User logout successful for user rahul
+2026-12-18 09:22:30 INFO Server shutdown initiated
